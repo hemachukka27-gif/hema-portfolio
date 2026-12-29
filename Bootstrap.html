@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Registration Form</title>
+  <!-- Bootstrap 5.3 CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+   <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow border-0 rounded-3">
+          
+          <!-- Form Header -->
+          <div class="card-header bg-primary text-white text-center py-4 rounded-top-3">
+            <h2 class="mb-1 fw-bold">College Registration Form</h2>
+            <p class="mb-0 small">Student Admission Portal (2026–2027)</p>
+          </div>
+          
+          <div class="card-body p-4 p-md-5">
+            <form class="needs-validation" novalidate>
+              
+              <!-- 1. Student Details -->
+              <h5 class="text-primary border-bottom pb-2 mb-3">1. Student Details</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-4">
+                  <label for="firstName" class="form-label">First Name</label>
+                  <input type="text" class="form-control" id="firstName" name="firstName" placeholder="Rohan" required>
+                  <div class="invalid-feedback">Please enter your first name.</div>
+                </div>
+                <div class="col-md-4">
+                  <label for="middleName" class="form-label">Middle Name</label>
+                  <input type="text" class="form-control" id="middleName" name="middleName" placeholder="Suresh">
+                </div>
+                <div class="col-md-4">
+                  <label for="lastName" class="form-label">Last Name</label>
+                  <input type="text" class="form-control" id="lastName" name="lastName" placeholder="Patil" required>
+                  <div class="invalid-feedback">Please enter your last name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="dob" class="form-label">Date of Birth</label>
+                  <input type="date" class="form-control" id="dob" name="dob" required>
+                  <div class="invalid-feedback">Please select your date of birth.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label d-block">Gender</label>
+                  <div class="form-check form-check-inline mt-2">
+                    <input class="form-check-input" type="radio" name="gender" id="genderMale" value="Male" required>
+                    <label class="form-check-label" for="genderMale">Male</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="gender" id="genderFemale" value="Female" required>
+                    <label class="form-check-label" for="genderFemale">Female</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="gender" id="genderOther" value="Other" required>
+                    <label class="form-check-label" for="genderOther">Other</label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Contact & Address -->
+              <h5 class="text-primary border-bottom pb-2 mb-3">2. Contact Information</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="email" name="email" placeholder="rohan.patil@example.com" required>
+                  <div class="invalid-feedback">Please provide a valid email address.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="mobile" class="form-label">Mobile Number</label>
+                  <input type="tel" class="form-control" id="mobile" name="mobile" placeholder="+91 98765 43210" required>
+                  <div class="invalid-feedback">Please enter your mobile number.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="parentName" class="form-label">Parent / Guardian Name</label>
+                  <input type="text" class="form-control" id="parentName" name="parentName" placeholder="Suresh Patil" required>
+                  <div class="invalid-feedback">Please enter parent or guardian name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="parentPhone" class="form-label">Parent / Guardian Phone</label>
+                  <input type="tel" class="form-control" id="parentPhone" name="parentPhone" placeholder="+91 91234 56789" required>
+                  <div class="invalid-feedback">Please enter guardian contact number.</div>
+                </div>
+                <div class="col-12">
+                  <label for="address" class="form-label">Permanent Address</label>
+                  <textarea class="form-control" id="address" name="address" rows="2" placeholder="House/Flat No., Street, City, State, PIN Code" required></textarea>
+                  <div class="invalid-feedback">Please enter your residential address.</div>
+                </div>
+              </div>
+
+              <!-- 3. Course & Academic Information -->
+              <h5 class="text-primary border-bottom pb-2 mb-3">3. Academic & Course Details</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="course" class="form-label">Course / Degree</label>
+                  <select class="form-select" id="course" name="course" required>
+                    <option value="" selected disabled>Choose a course...</option>
+                    <option value="B.Tech / B.E.">B.Tech / B.E. (Engineering)</option>
+                    <option value="B.Sc">B.Sc (Bachelor of Science)</option>
+                    <option value="B.Com">B.Com (Bachelor of Commerce)</option>
+                    <option value="BBA">BBA (Business Administration)</option>
+                    <option value="BCA">BCA (Computer Applications)</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a course.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="branch" class="form-label">Specialization / Branch</label>
+                  <select class="form-select" id="branch" name="branch" required>
+                    <option value="" selected disabled>Choose a branch...</option>
+                    <option value="Computer Science">Computer Science & Engineering</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Electronics">Electronics & Telecommunication</option>
+                    <option value="Mechanical">Mechanical Engineering</option>
+                    <option value="General">General / Not Applicable</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a branch.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="prevCollege" class="form-label">Previous School / Junior College</label>
+                  <input type="text" class="form-control" id="prevCollege" name="prevCollege" placeholder="Enter school/college name" required>
+                  <div class="invalid-feedback">Please enter your previous school or college.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="marks" class="form-label">12th / Qualifying Marks (%)</label>
+                  <input type="number" step="0.01" min="0" max="100" class="form-control" id="marks" name="marks" placeholder="e.g., 88.40" required>
+                  <div class="invalid-feedback">Enter a valid percentage (0–100).</div>
+                </div>
+              </div>
+
+              <!-- Declaration Checkbox -->
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="declaration" required>
+                <label class="form-check-label" for="declaration">
+                  I confirm that the details entered above are accurate and complete.
+                </label>
+                <div class="invalid-feedback">You must agree before submitting.</div>
+              </div>
+
+              <!-- Submit & Reset Buttons -->
+              <div class="d-flex justify-content-end gap-2">
+                <button type="reset" class="btn btn-outline-secondary px-4">Clear Form</button>
+                <button type="submit" class="btn btn-primary px-5">Register Now</button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://jsdelivr.net"></script>
+  
+  <!-- Form Validation Script -->
+  <script>
+    (() => {
+      'use strict';
+      const forms = document.querySelectorAll('.needs-validation');
+      Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+          if (!form.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+          }
+          form.classList.add('was-validated');
+        }, false);
+      });
+    })();
+  </script>
+</body>
+</html>ṇ
