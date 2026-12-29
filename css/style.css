@@ -1,64 +1,238 @@
-body {
-    background-color:aliceblue;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-nav{
-    background-color: rgb(9, 9, 102);  
-    color: White;
-    display: flex;  
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fc;
+    color: #222;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+nav h1 {
+    color: blue;
+    font-size: 26px;
+}
+
+nav div {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+/* Home Section */
+
+.my-section {
+    min-height: 500px;
+    display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0px 10px;
+    padding: 60px 8%;
+    gap: 40px;
 }
-a{
-    text-decoration: none;
-    color: white;
-    padding: 0px 10px;
+
+.profile-content {
+    flex: 1;
+}
+
+.profile-content h4 {
+    color: blue;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.profile-content h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.profile-content h1 span {
+    color: blue;
+}
+
+.profile-content h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.profile-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
 .btn {
+    display: inline-block;
+    padding: 12px 25px;
     text-decoration: none;
-    padding: 10px 18px;
-    margin:5px;
-  
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.btn-blue { background-color: blue; }
-.btn-black { background-color: black; }
+.btn-blue {
+    background-color: blue;
+    color: white;
+}
 
-.my-section {
-    padding: 5%;
+.btn-black {
+    background-color: #222;
+    color: white;
 }
-.my-img {
-    width: 400px;
-    height:300px;
-    border-radius: 50%;
-    border: 20px;
-    display: block;
-    margin-left: auto;
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
 }
-.profile{
-    height: 300px;
-    width: 300px;
-    border-radius: 50%;
-    border: 10px solid rgb(190, 190, 251);
-     object-fit: cover;
-}
-.profile-section{
+
+/* Round Profile Image */
+
+.profile-container {
+    flex: 1;
     display: flex;
-    margin: 10px;
+    justify-content: flex-end;
+    align-items: center;
 }
-.skill-top{
-   margin-left: 40%;
-}
-.skill-card{
-    border-radius: 10px;
-    border: 1px solid black;
+
+.profile {
     width: 300px;
-    padding: 10px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 6px solid blue;
+    box-shadow: 0 8px 25px rgba(0,0,255,0.18);
 }
-.skill-card-section{
+
+/* Skills Section */
+
+#Skills {
+    padding: 60px 8%;
+    background-color: white;
+}
+
+.skill-top {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skill-top h4 {
+    color: blue;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.skill-top p {
+    color: #666;
+}
+
+.skill-card-section {
     display: grid;
-    grid-template-columns: auto auto auto;
-    gap: 20px;
-    justify-content: center;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: #f8f9fc;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+}
+
+.skill-card h3 {
+    color: blue;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #555;
+}
+
+/* Footer */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav div {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .my-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    .profile-container {
+        justify-content: center;
+    }
+
+    .profile {
+        width: 220px;
+        height: 220px;
+    }
+
+    .profile-content h1 {
+        font-size: 30px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .skill-card-section {
+        grid-template-columns: 1fr;
+    }
 }
